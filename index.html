@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js" integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="port.css">
+    <script src="nav.js"></script>
+    <script type="text/javascript"
+        src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js">
+</script>
+<script type="text/javascript">
+   (function(){
+      emailjs.init({
+        publicKey: "-EG9IG4Bxtu37kWJm",
+      });
+   })();
+</script>
+</head>
+<body>
+<ul class="nav my-3 mx-3">
+  <li class="nav-item">
+    <a class="nav-link active" aria-current="page" href="#">Home</a>
+  </li>
+  <li class="nav-item">
+    <a class="nav-link" href="#">About</a>
+  </li>
+  <li class="nav-item">
+    <a class="nav-link" href="#">Portfolio</a>
+  </li>
+  <li class="nav-item">
+    <a class="nav-link" href="#">Contact Me</a>
+  </li>
+</ul>
+
+<div class="container-fluid">
+  <div class="text-bg-secondary p-4">
+    <h2>Hey it's me..</h2>
+    <h1>MOHAMMED IHSAN P A</h1>
+<p class="fw-lighter">Developer,building scale bleand user-friendly web applications.</p>
+</div>
+<div class="text-center">
+<img src="ihsan.jpg" class="rounded my-3" alt="M.ihsan" width="430px" height="350px">
+</div>
+</div>
+</div>
+</div>
+<div class="container mt-5">
+  <div class="row">
+    <div class="col">
+      <h3 class="mb-3">Experience</h3>
+       <div class="card">
+        <div  class="card-body">
+      <div class="mx-3">
+        <h4>Trainee at Bridgeon Solution</h4>
+       <div><strong>Present</strong></div>
+      </div>
+        <ul >
+          <li>
+            Participated in the GITHUB Workshop at Vaibhava Edufest,school of Engineering
+          </li>
+        </ul>
+        </div>
+        </div>
+    </div>
+     <div class="col">
+      <h3 class="mb-3">Skills</h3>
+      <div class="mx-3">
+      <div class="card">
+        <div class="card-body">  
+         <ul>
+          <li>HTML</li>
+          <li>CSS</li>
+          <li>JAVASCRIPT</li>
+         </ul>
+          </div>
+        </div>
+      </div>
+  </div>
+</div>
+<div class="container mt-5">
+  <h3>Projects</h3>
+  <div class="row">
+    <div class="col-lg-3 ">
+      <div  class="card">
+         <img src="med.jpg.jpg" class="card-img-top" alt="medicine">
+        <div class="card-body">
+          <div class="card-title">
+            <h5></h5>
+            <div class="card-text">
+            <b>Medicine Donation:A Chatbot Solution</b>
+            <ul>
+              <li>A website tha helps people to find needed unused surplus medicine.</li>
+              <li>This chatbot will helps to know about medicine and their dosage.</li>
+            </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="col-lg-3  mx-5">
+      <div  class="card">
+         <img src="tra.jpg.jpg" class="card-img-top" alt="travel">
+        <div class="card-body">
+          <div class="card-title">
+            <h5></h5>
+            <div class="card-text">
+            <b>Clone Project</b>
+            <ul>
+              <li>Built a simplified yet functional clone of EaseMyTrip, a leading Indian travel booking platform offering flights, hotels, and holiday packages.</li>
+            </ul> 
+            <br> </br>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+        <div class="col-lg-3 ">
+      <div  class="card">
+         <img src="coming.jpg" class="card-img-top" alt="medicine">
+        <div class="card-body">
+          <div class="card-title">
+            <h5>COMING SOON</h5>
+            <p><small>Working on new project.</small></p>
+  </div>
+  </div>
+  </div>
+  </div>
+
+   <div class="container bg-light border mt-5">
+      <div class="row">
+        <div class="col-md-6 p-5 bg-primary text-white">
+          <h2>Catch Me</h2>
+          <p>Feel free to reach out about opportunities or collaboration.</p>
+        </div>
+        <div class="col-md-6 p-4">
+          <h3>Contact Form</h3>
+          <form>
+            <div class="mb-3">
+              <label for="name" class="form-label">Name</label>
+              <input type="text" class="form-control" id="name" placeholder="Enter your name">
+            </div>
+            <div class="mb-3">
+              <label for="email" class="form-label">Email</label>
+              <input type="email" class="form-control" id="email" placeholder="Enter your email">
+            </div>
+            <div class="mb-3">
+              <label for="message" class="form-label">Message</label>
+              <textarea class="form-control" id="message" rows="3" placeholder="Your message"></textarea>
+            </div>
+            <button type="button" onclick="sendEmail()" class="btn btn-primary">Send Message</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+
+      </body>
+
+
+
